@@ -1,0 +1,38 @@
+sujet: "Agents IA autonomes et systèmes multi-agents"
+
+problematique: >
+  Jusqu'où les agents autonomes peuvent-ils remplacer ou assister
+  les humains dans les processus complexes de traitement et
+  d'analyse des données ?
+
+destinataire:
+  profil: "Responsable data d'une PME qui envisage d'automatiser des analyses"
+  besoin: "Rester informé sans lire des dizaines de sources chaque semaine"
+
+decision_visee: >
+  Décider si, quand et avec quel framework introduire des agents IA
+  dans un processus d'analyse de données, et avec quel niveau
+  de contrôle humain.
+
+perimetre:
+  - Frameworks d'agents et architectures multi-agents
+  - Usage d'API, de bases de données et d'outils externes (dont MCP)
+  - Mémoire, planification et autonomie des agents
+  - Évaluation des performances et limites
+  - Sécurité, erreurs et contrôle humain
+
+exclusions:
+  - Chatbots simples sans capacité d'action
+  - Robotique physique
+  - Actualités financières (levées de fonds, valorisations)
+  - Contenus marketing sans information technique vérifiable
+
+frequence:
+  collecte: "quotidienne (automatique, n8n)"
+  qualification: "tous les 1 à 2 jours (manuelle)"
+  livrable: "hebdomadaire (brief publié le <jour>)"
+
+livrable:
+  format: "Brief d'une page maximum, chaque ligne sourcée"
+  contenu: "Urgents, faits marquants, impact pour le destinataire, radar"
+  diffusion: "Notion, avec alerte Telegram ou Discord"
